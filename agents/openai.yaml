@@ -1,0 +1,4 @@
+interface:
+  display_name: "Form & Shade · Dental Visuals"
+  short_description: "从脱敏口内照和牙片出发，设计病例方图、牙周对照、根管示意与手绘草稿"
+  default_prompt: "用 $form-and-shade-dental-visuals 处理这组口腔病例。先找出原片最值得展示的细节，保留真实形态，为这例独立构图，给我最合适的成品和手机预览。"
