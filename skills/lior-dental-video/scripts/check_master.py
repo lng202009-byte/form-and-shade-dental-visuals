@@ -20,10 +20,13 @@ def main():
     opt = ["-hwaccel", "cuda"] if args.cuda else []
     cmd = [exe, "-hide_banner", "-nostats", "-xerror", *opt, "-i", args.file,
            "-map", "0:v:0", "-map", "0:a:0", "-vf", "showinfo=checksum=0",
-           "-af", "ashowinfo,ebur128=peak=true:framelog=verbose", "-fps_mode", "passthrough",
+           "-af", "ebur128=peak=true:framelog=verbose", "-fps_mode", "passthrough",
            "-f", "null", "-"]
     n = misses = 0
-    audio_end = 0.0
+    pcm = subprocess.check_output([exe, "-v", "error", "-xerror", "-i", args.file,
+                                   "-map", "0:a:0", "-ac", "1", "-ar", "8000",
+                                   "-f", "s16le", "-"])
+    audio_end = len(pcm)/16000
     tb = first = stream = peak = None
     proc = subprocess.Popen(cmd, stderr=subprocess.PIPE, text=True, errors="replace")
     for line in proc.stderr:
@@ -34,11 +37,7 @@ def main():
         if m:
             tb = Fraction(m[1])
         m = re.search(r"\bn:\s*(\d+)\s+pts:\s*(-?\d+)", line)
-        if "ashowinfo" in line:
-            au = re.search(r"pts_time:(\S+).*?rate:(\d+) nb_samples:(\d+)", line)
-            if au:
-                audio_end = float(au[1]) + int(au[3])/int(au[2])
-        elif m and "showinfo" in line:
+        if m and "Parsed_showinfo_" in line:
             if first is None:
                 first = int(m[2])
             if not tb or abs((int(m[2])-first)*tb - Fraction(n,60)) > tb/2:
