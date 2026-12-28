@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lior 口腔视频制作"
+  short_description: "按原生画幅制作口腔医学视频，逐项核查渐变、音画、字幕和停顿"
+  default_prompt: "使用 $lior-dental-video 制作并验收口腔视频，保护原稿、补录和真实影像。"
