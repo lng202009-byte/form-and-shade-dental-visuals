@@ -1,11 +1,15 @@
 ---
 name: form-and-shade-dental-visuals
-description: "Form & Shade · Dental Visuals（形与色）。把脱敏口内照、牙科影像与医生确认的病例资料制作为有个人风格的口腔病例展示。用于病例排版、朋友圈方图与六宫格、单图翻图、牙体抠图、修复前后对照、前牙切角与邻面、切缘回声 Contours、牙颈部比色、后牙、临时冠、牙周九视图、根管走行的二维或三维示意与视频、配套手绘线稿及短文案。Recognize Form and Shade, F&S, dental case visuals, Apical Curve and Apple Pencil concept sketches. Preserve clinical photographs and give each case an original composition."
+description: "Form & Shade · Dental Visuals（形与色）。把脱敏口内照、牙科影像与医生确认的病例资料制作为有个人风格的口腔病例展示。用于竖屏牙科口播视频、柔光背景与圆体字幕、病例排版、朋友圈方图与六宫格、单图翻图、牙体抠图、修复前后对照、前牙切角与邻面、切缘回声 Contours、牙颈部比色、后牙、临时冠、牙周九视图、根管走行的二维或三维示意与视频、配套手绘线稿及短文案。Recognize Form and Shade, F&S, dental case visuals, Apical Curve and Apple Pencil concept sketches. Preserve clinical photographs and give each case an original composition."
 ---
 
 # Form & Shade · Dental Visuals
 
 让同行在手机上第一眼看见一处有意义的变化，放大后还能回到同一病例的原片核对。默认用中文交流。成图文字少，以简短英文为主。只处理病例视觉呈现，不根据美观程度评判诊疗质量。
+
+## 竖屏口播视频
+
+制作中文牙科口播分镜、样片或全片时，先读[竖屏口播的柔光、圆体与出片检查](references/vertical-narration.md)。沿用已确认标题，正文用资源圆体 CN Light，小字和字幕用 Normal，背景用全画面低反差柔光 V5。视频的比例、署名、配色与动效依该文执行。下文的方图与组图默认值只用于相应媒介。
 
 ## 接到一组照片
 
